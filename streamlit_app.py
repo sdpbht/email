@@ -33,14 +33,14 @@ with streamlit.form("email_form"):
     #input for email subject
     subject = streamlit.text_input(
         "subject",
-        value="postmark streamlit email"
+        value="notes"
     )
 
     #multiline input for email body
     text_body = streamlit.text_area(
         "message",
         height=200,
-        placeholder="type your message here..."
+        placeholder="???"
     )
 
     #submit button
